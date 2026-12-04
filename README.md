@@ -8,7 +8,7 @@ A few things I'm proud of, and what they say about how I work:
 - **I finish things and put them in front of real users.** Royale IQ is live at [royaleiq.com](https://royaleiq.com), running on a growing archive of real battles. I run it myself: deploys, HTTPS, backups, rate limiting, and a nightly data backup.
 - **I don't trust a result until it survives a fair test.** I split by time so models never train on the future, check for leakage, and report uncertainty. When the Sun turned out to barely help our debris model, we said so instead of dressing it up.
 - **I debug from evidence.** When users hit connection errors, I matched the proxy logs to the deploy history, found the cause and fixed it, instead of guessing.
-- **I carry a full course load and build on the side.** Straight A's, plus three real projects with working demos.
+- **I carry a full course load and build on the side.** Straight A's, plus four real projects with working demos.
 - **I work well in a team.** On Space Cadet I owned the game, the feature transformer and the API, and I still worked on the shared pipeline with everyone else.
 
 ## Featured work
@@ -25,6 +25,11 @@ A few things I'm proud of, and what they say about how I work:
 - Random Forest reached R² 0.98 on a held-out 2023 test set, with time-series cross-validation (R² 0.96) so the model never trains on the future.
 - K-Means on census demographics plus pollution grouped neighborhoods by pollution and demographics. The result was more nuanced than "poor areas are more polluted," and the write-up says so.
 
+**[AK's AI Repair](https://github.com/akhan69-hash/aks-ai-repair)** ([live demo](https://frontend-kappa-sepia-2h5z0uwceb.vercel.app)): describe a car problem in your own words ("my car is making a noise") and get matched to the right repair service.
+- A custom scikit-learn transformer (synonyms, typo handling, light stemming) feeding TF-IDF, ranking a 66-service catalog by cosine similarity. Served by FastAPI on Modal, with a Vercel frontend and a Postman test collection.
+- Checks real NHTSA recall data for the customer's make, model and year and flags relevant recalls.
+- I A/B tested my own design: an SVD step tied plain TF-IDF on accuracy but was overconfident on its one wrong answer, so I removed it.
+
 ## More projects
 
 **[Clash Royale Battle Explorer](https://github.com/akhan69-hash/DTSC-3601)**: Streamlit and Plotly EDA app over 20,000 battles.
@@ -37,9 +42,10 @@ A few things I'm proud of, and what they say about how I work:
 |---|---|
 | **Data science and statistics** | Python, pandas, NumPy, scikit-learn, regression and classification, Random Forest, gradient boosting, K-Means, time-series cross-validation, leakage checks, bootstrap confidence intervals, feature engineering |
 | **Visualization and notebooks** | Plotly, matplotlib, Streamlit, Jupyter |
-| **Backend and APIs** | FastAPI, SQL, SQLite, Supabase (auth), REST APIs, rate limiting |
+| **Backend and APIs** | FastAPI, SQL, SQLite, Supabase (auth), REST API design and third-party API integration (Supercell, NHTSA), rate limiting |
 | **Frontend** | React, Vite, Tailwind, Next.js, TypeScript |
 | **Deploy and operations** | Docker, Caddy (HTTPS), Modal, Linux servers on Oracle Cloud, automated backups, server hardening |
+| **AI-assisted development** | Claude Code every day: I use it to move fast, and I read, test and validate everything it writes |
 | **Habits** | Git, small commits, tests before "done", writing up limitations honestly |
 
 ## Get in touch
